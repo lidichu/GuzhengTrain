@@ -139,7 +139,8 @@
       ],
       "why": "常被問 AI 的決策型問題",
       "note": "不可宣稱醫學或發育研究結論,除非有可靠來源",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-11-24"
     },
     {
       "slug": "guzheng-schools-and-styles",
