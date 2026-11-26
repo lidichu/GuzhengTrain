@@ -370,6 +370,9 @@ function ensureSiteLinks() {
     }
     h = h.replace(/(\n(\s*)<li><a href="\/learning\/">學習指南<\/a><\/li>)(?!\n\s*<li><a href="\/articles\/">)/,
       '$1\n$2<li><a href="/articles/">古箏知識專欄</a></li>');
+    // 頁尾快速連結:「首頁」後面加「新莊古箏教室」在地介紹頁
+    h = h.replace(/(\n(\s*)<li><a href="\/">首頁<\/a><\/li>)(?!\n\s*<li><a href="\/xinzhuang\/">)/,
+      '$1\n$2<li><a href="/xinzhuang/">新莊古箏教室</a></li>');
     if (h !== before) { writeKeepEol(rel, h); changed++; }
   }
   return changed;
@@ -384,6 +387,7 @@ function buildSitemap() {
     ...articles.map(a => ({ loc: `/articles/${a.slug}.html`, pri: '0.8', freq: 'monthly', last: a.dateModified || a.datePublished })),
     { loc: '/learning/', file: 'learning/index.html', pri: '0.9', freq: 'monthly' },
     ...learning.map(f => ({ loc: `/learning/${f}`, file: `learning/${f}`, pri: '0.8', freq: 'monthly' })),
+    { loc: '/xinzhuang/', file: 'xinzhuang/index.html', pri: '0.9', freq: 'monthly' },
     { loc: '/Certificates/', file: 'Certificates/index.html', pri: '0.8', freq: 'monthly' },
     { loc: '/quiz/', file: 'quiz/index.html', pri: '0.6', freq: 'yearly' }
   ];
@@ -432,6 +436,7 @@ ${learning.map(f => { const m = meta('learning/' + f); return `- [${m.h1}](${SIT
 
 ## 其他
 
+- [新莊古箏教室｜箏心古箏音樂教室](${SITE}/xinzhuang/)：教室在地介紹，含課程費用、師資、媒體報導、預約方式與常見問題
 - [2026 古箏考級與比賽情報](${SITE}/Certificates/)：國樂學會檢定、黃鐘獎全國音樂考級與各大古箏比賽時程，每月更新
 - [古箏能力測驗](${SITE}/quiz/)：線上測驗了解自己的古箏程度
 - [RSS 訂閱](${SITE}/articles/feed.xml)
