@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-01",
   "rule": "依序取第一個 status=pending 的題目;剩餘 pending 少於 6 題時,依 facts.md 的主題策略補新題目(不可與既有文章或已發布題目重疊)",
   "topics": [
     {
@@ -167,7 +167,8 @@
       ],
       "why": "保養與配件類查詢",
       "note": "避免與 02 篇義甲佩戴段落重複,聚焦選購與問題排除",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-01"
     },
     {
       "slug": "how-long-to-practice-daily",
