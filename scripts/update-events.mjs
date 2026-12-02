@@ -27,7 +27,13 @@
  */
 
 import { GoogleGenAI } from "@google/genai";
+import { Agent, setGlobalDispatcher } from "undici";
 import fs from "node:fs/promises";
+
+// Node 內建 fetch(undici)預設 headersTimeout = 300 秒:伺服器 5 分鐘內沒回 header 就丟 "fetch failed"。
+// Gemini 開 googleSearch + urlContext 抓多個網頁時偶爾會超過 5 分鐘(2026-12-01 #18 就是剛好卡在 5 分鐘),
+// 所以把逾時放寬到 12 分鐘。
+setGlobalDispatcher(new Agent({ headersTimeout: 12 * 60_000, bodyTimeout: 12 * 60_000 }));
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -195,8 +201,15 @@ console.log(`🤖 呼叫 ${MODEL} (啟用 googleSearch,通常需要 30-90 秒)..
 const t0 = Date.now();
 let rawOutput;
 let groundingChunks = [];
-try {
-  const response = await ai.models.generateContent({
+
+// 網路層錯誤(fetch failed / 連線重設)或 Gemini 5xx/429 暫時性錯誤 → 重試一次
+function isTransient(err) {
+  const msg = `${err?.message || ""} ${err?.cause?.code || ""} ${err?.cause?.message || ""}`;
+  return /fetch failed|ECONNRESET|ETIMEDOUT|UND_ERR|socket|\b(429|500|502|503|504)\b|UNAVAILABLE|overloaded/i.test(msg);
+}
+
+async function callGemini() {
+  return ai.models.generateContent({
     model: MODEL,
     contents: userPrompt,
     config: {
@@ -208,6 +221,19 @@ try {
       temperature: 0.2,
     },
   });
+}
+
+try {
+  let response;
+  try {
+    response = await callGemini();
+  } catch (err) {
+    if (!isTransient(err)) throw err;
+    const cause = err.cause ? ` (cause: ${err.cause.code || err.cause.message})` : "";
+    console.warn(`⚠️ 第一次呼叫失敗:${err.message}${cause},30 秒後重試一次...`);
+    await new Promise(r => setTimeout(r, 30_000));
+    response = await callGemini();
+  }
 
   rawOutput = response.text || "";
   // groundingMetadata 可能在不同層級(不同 SDK 版本)
@@ -242,7 +268,9 @@ try {
     }, null, 2));
   }
 } catch (err) {
-  console.error("❌ Gemini API 呼叫失敗:", err.message);
+  // "fetch failed" 本身沒資訊,真正原因在 err.cause(例如 UND_ERR_HEADERS_TIMEOUT)
+  const cause = err.cause ? ` (cause: ${err.cause.code || ""} ${err.cause.message || ""})` : "";
+  console.error("❌ Gemini API 呼叫失敗:", err.message + cause);
   if (err.message?.includes("API key")) {
     console.error("   檢查 GEMINI_API_KEY 是否正確,以及該 key 是否啟用了 Gemini API");
   }

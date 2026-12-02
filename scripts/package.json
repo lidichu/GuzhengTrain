@@ -10,7 +10,8 @@
     "cleanup-expired": "node cleanup-expired.mjs"
   },
   "dependencies": {
-    "@google/genai": "^1.0.0"
+    "@google/genai": "^1.0.0",
+    "undici": "^7.0.0"
   },
   "engines": {
     "node": ">=20"
