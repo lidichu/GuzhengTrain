@@ -20,70 +20,6 @@
     "note": "夏季場已結束，秋冬新竹、台南、台中場次"
   },
   {
-    "id": "comp-superior-culture-autumn-2026",
-    "title": "2026 深秋中樂節",
-    "type": "competition",
-    "location": "香港 (線上)",
-    "regEnd": "2026-10-15",
-    "link": "https://www.superiorculture.com/autumnchinesemusic2026",
-    "officialSite": "https://www.superiorculture.com/",
-    "note": "線上影片比賽，含古箏、琵琶等多項中樂樂器",
-    "resultDate": "2026-11-15"
-  },
-  {
-    "id": "exam-scm-nov-site-1",
-    "title": "國樂學會考級 - 11月場 (北/南)",
-    "type": "exam",
-    "location": "台北、台南",
-    "regEnd": "2026-10-08",
-    "examDates": [
-      "2026-11-08"
-    ],
-    "link": "https://scm-event.tw/",
-    "officialSite": "https://www.facebook.com/scm.org.tw/",
-    "note": "11月上旬場次，報名已截止"
-  },
-  {
-    "id": "exam-scm-nov-site-2",
-    "title": "國樂學會考級 - 11月場 (高/竹)",
-    "type": "exam",
-    "location": "高雄、新竹",
-    "regEnd": "2026-10-22",
-    "examDates": [
-      "2026-11-22"
-    ],
-    "link": "https://scm-event.tw/",
-    "officialSite": "https://www.facebook.com/scm.org.tw/",
-    "note": "11月下旬場次，報名已截止"
-  },
-  {
-    "id": "comp-faya-cup-2026",
-    "title": "2026 法雅盃音樂大賽",
-    "type": "competition",
-    "location": "台北 (台北生技園區)",
-    "regStart": "2026-08-15",
-    "regEnd": "2026-10-24",
-    "examDates": [
-      "2026-11-15"
-    ],
-    "link": "https://www.kfem.info/fallamusic-ch",
-    "officialSite": "https://www.kfem.info/",
-    "note": "含國樂、鋼琴、弦樂、管樂等多種項目"
-  },
-  {
-    "id": "exam-hz-2026-11-25-net",
-    "title": "黃鐘獎全國音樂檢定 - 11/25 網路考級",
-    "type": "exam",
-    "location": "線上",
-    "regEnd": "2026-11-06",
-    "examDates": [
-      "2026-11-25"
-    ],
-    "link": "https://www.beclass.com/rid=30528366aac9dc28e489",
-    "officialSite": "https://ambitious-watermelon-ddjt20.mystrikingly.com/4",
-    "note": "11月初截止報名"
-  },
-  {
     "id": "exam-scm-dec-net",
     "title": "國樂學會考級 - 12月場 (網路)",
     "type": "exam",
@@ -327,5 +263,103 @@
     "link": "https://www.beclass.com/rid=315289d6ad7a70ad5ae9",
     "officialSite": "https://ambitious-watermelon-ddjt20.mystrikingly.com/4",
     "note": "2027年初現場考級，開放報名中"
+  },
+  {
+    "id": "exam-hz-2027-02-21-nantou",
+    "title": "黃鐘獎全國音樂檢定 - 2027年02/21 南投場",
+    "type": "exam",
+    "location": "南投 (現場)",
+    "regEnd": "2027-01-21",
+    "examDates": [
+      "2027-02-21"
+    ],
+    "link": "https://www.beclass.com/default.php?name=Search&op=relation&v=VQJWVwk=&f",
+    "officialSite": "https://ambitious-watermelon-ddjt20.mystrikingly.com/4",
+    "note": "2027年2月現場考級，開放報名中"
+  },
+  {
+    "id": "exam-hz-2027-03-17-net",
+    "title": "黃鐘獎全國音樂檢定 - 2027年03/17 網路考級",
+    "type": "exam",
+    "location": "線上",
+    "regEnd": "2027-03-07",
+    "examDates": [
+      "2027-03-17"
+    ],
+    "link": "https://www.beclass.com/default.php?name=Search&op=relation&v=VQJWVwk=&f",
+    "officialSite": "https://ambitious-watermelon-ddjt20.mystrikingly.com/4",
+    "note": "2027年3月網路考級，考前10天上傳"
+  },
+  {
+    "id": "comp-tainan-music-2027",
+    "title": "2027 大台南國際音樂大賽",
+    "type": "competition",
+    "location": "台南 (歸仁文化中心)",
+    "regStart": "2026-12-05",
+    "regEnd": "2026-12-18",
+    "examDates": [
+      "2027-02-28"
+    ],
+    "link": "http://www.cheer100music.com/",
+    "officialSite": "http://www.cheer100music.com/",
+    "note": "含古箏、琵琶等國樂獨奏項目，12/5開放報名"
+  },
+  {
+    "id": "comp-prague-2027",
+    "title": "2027 布拉格全國音樂大賽",
+    "type": "competition",
+    "location": "台灣各區",
+    "examDates": [
+      "2027-06-19",
+      "2027-06-20",
+      "2027-07-03",
+      "2027-07-04",
+      "2027-07-31",
+      "2027-08-01",
+      "2027-08-14",
+      "2027-08-15",
+      "2027-10-16",
+      "2027-10-17",
+      "2027-11-13",
+      "2027-11-14",
+      "2027-12-18",
+      "2027-12-19"
+    ],
+    "link": "https://pragues.com.tw/",
+    "officialSite": "https://pragues.com.tw/",
+    "note": "2027年排程公告，含高雄、台北、台中等場"
+  },
+  {
+    "id": "exam-prague-2027",
+    "title": "2027 布拉格全國音樂能力檢定",
+    "type": "exam",
+    "location": "台灣各區",
+    "examDates": [
+      "2027-03-14",
+      "2027-03-21",
+      "2027-03-28",
+      "2027-04-11",
+      "2027-04-25",
+      "2027-05-16",
+      "2027-06-06",
+      "2027-07-11",
+      "2027-07-25",
+      "2027-09-05",
+      "2027-09-19",
+      "2027-10-31",
+      "2027-11-07"
+    ],
+    "link": "https://pragues.com.tw/",
+    "officialSite": "https://pragues.com.tw/",
+    "note": "2027全年檢定排程，含古箏等國樂項目"
+  },
+  {
+    "id": "comp-excellence-cup-2027",
+    "title": "2027 台灣卓越盃音樂公開賽",
+    "type": "competition",
+    "location": "台北 (蘆洲功學社音樂廳)",
+    "link": "https://www.music-taiwan.com/",
+    "officialSite": "https://www.music-taiwan.com/",
+    "note": "含古箏獨奏、琵琶獨奏及古箏重奏項目"
   }
 ]
