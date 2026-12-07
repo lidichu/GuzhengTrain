@@ -98,6 +98,7 @@ function head({ title, description, url, image, type, extraCss, jsonld }) {
     gtag('js', new Date());
     gtag('config', '${GA}');
   </script>
+  <script src="/ads-tracking.js" defer></script>
   <script type="application/ld+json">
 ${JSON.stringify(jsonld, null, 2).replace(/^/gm, '  ')}
   </script>
@@ -422,7 +423,7 @@ function buildLlms() {
 - 地點：新北市新莊區，鄰近新莊體育場、新泰國中（不公開門牌，預約後提供交通資訊）
 - 營業時間：週一至週日 09:00–22:00
 - 課程：古箏一對一教學、琵琶課程、考級輔導、$350 體驗課
-- 師資：創辦人廖美華老師（15 年教學經驗、經營 YouTube 古箏教學頻道），以及科班出身的古箏與琵琶教師群；其中軒軒老師曾獲黃鐘獎世界古箏大賽特鐘特獎
+- 師資：創辦人廖美華老師（15 年教學經驗、經營 YouTube 古箏教學頻道），以及科班出身的古箏與琵琶教師群
 - 預約方式：官方 LINE @swn8120u，或填寫體驗課報名表
 - 網站：${SITE}/
 
