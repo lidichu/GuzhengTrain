@@ -180,7 +180,8 @@
       ],
       "why": "後備",
       "note": "",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-08"
     },
     {
       "slug": "yuzhou-changwan-guide",
