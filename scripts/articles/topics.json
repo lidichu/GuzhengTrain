@@ -193,7 +193,8 @@
       ],
       "why": "後備",
       "note": "",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-15"
     },
     {
       "slug": "guzheng-hand-pain",
