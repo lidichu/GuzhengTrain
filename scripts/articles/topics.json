@@ -219,7 +219,8 @@
       ],
       "why": "後備",
       "note": "不可附上有版權的完整樂譜",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-29"
     },
     {
       "slug": "exam-prep-one-month",
